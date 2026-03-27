@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAVANCH-IA | Ingeniería & Inteligencia de Flotas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ocean: {
+                            950: '#020617', // Fondo ultra oscuro
+                            900: '#0f172a', // Fondo secciones
+                            800: '#1e293b',
+                            500: '#0ea5e9', // Azul principal
+                            400: '#38bdf8', // Cian brillante
+                        },
+                        cavancha: '#00d2ff',
+                    },
+                    backgroundImage: {
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, rgba(0, 210, 255, 0.15), transparent),
+                        radial-gradient(circle at bottom left, rgba(14, 165, 233, 0.1), transparent);
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #00d2ff, #38bdf8, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-ocean-950 text-slate-200 font-sans antialiased overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-ocean-500 rounded-lg flex items-center justify-center shadow-lg shadow-ocean-500/20">
+                        <i class="fas fa-microchip text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold tracking-tighter text-white">CAVANCH-<span class="text-ocean-400">IA</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center text-sm font-medium">
+                    <a href="#problema" class="hover:text-ocean-400 transition-colors">El Problema</a>
+                    <a href="#solucion" class="hover:text-ocean-400 transition-colors">Solución IA</a>
+                    <a href="#dashboards" class="hover:text-ocean-400 transition-colors">Dashboards</a>
+                    <a href="#adn" class="hover:text-ocean-400 transition-colors">ADN</a>
+                    <a href="#contacto" class="bg-ocean-500 hover:bg-ocean-400 text-white px-5 py-2 rounded-full transition-all shadow-lg shadow-ocean-500/25">Solicitar Demo</a>
+                </div>
+                <div class="md:hidden text-2xl">
+                    <i class="fas fa-bars text-ocean-400"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-20 hero-gradient">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right" data-aos-duration="1000">
+                <span class="inline-block py-1 px-3 rounded-full bg-ocean-500/10 border border-ocean-500/20 text-ocean-400 text-xs font-semibold uppercase tracking-widest mb-6">
+                    Ingeniería de Flotas 4.0
+                </span>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white leading-tight mb-6">
+                    Convertimos los datos de tu GPS en <span class="text-gradient">dinero ahorrado</span>.
+                </h1>
+                <p class="text-lg text-slate-400 mb-10 max-w-lg">
+                    Ante el alza imparable del diesel, la ingeniería y la IA son tu mejor aliado. Controla combustible, ralentí y comportamiento en tiempo real.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contacto" class="px-8 py-4 bg-ocean-500 hover:bg-ocean-400 text-white rounded-xl font-bold text-center transition-all transform hover:scale-105 shadow-xl shadow-ocean-500/30">
+                        Solicitar Demo Gratuita
+                    </a>
+                    <a href="#solucion" class="px-8 py-4 bg-white/5 hover:bg-white/10 border border-white/10 text-white rounded-xl font-bold text-center transition-all">
+                        Ver cómo funciona
+                    </a>
+                </div>
+            </div>
+            <div class="relative" data-aos="zoom-in" data-aos-duration="1200">
+                <div class="absolute -inset-4 bg-ocean-400/20 blur-3xl rounded-full"></div>
+                <div class="glass p-4 rounded-3xl border border-white/10 relative">
+                    <img src="https://images.unsplash.com/photo-1580674285054-bed31e145f59?auto=format&fit=crop&q=80&w=800" alt="Fleet Management" class="rounded-2xl shadow-2xl opacity-80">
+                    <div class="absolute -bottom-6 -right-6 bg-ocean-900 p-6 rounded-2xl border border-ocean-400/30 shadow-2xl">
+                        <div class="flex items-center space-x-4">
+                            <div class="text-ocean-400 text-3xl font-bold">-24%</div>
+                            <div class="text-xs text-slate-400 uppercase tracking-tighter leading-tight">Gasto en<br>Combustible</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- El Problema -->
+    <section id="problema" class="py-24 bg-ocean-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">¿Tu flota está quemando dinero?</h2>
+                <p class="text-slate-400">Los problemas invisibles que la telemetría estándar no te ayuda a resolver.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="glass p-8 rounded-2xl hover:border-red-500/30 transition-all group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 bg-red-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-gas-pump text-red-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Ralentí Excesivo</h3>
+                    <p class="text-slate-400 text-sm">Motores encendidos sin movimiento consumen hasta el 10% del presupuesto de combustible sin que lo notes.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="glass p-8 rounded-2xl hover:border-red-500/30 transition-all group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 bg-red-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-droplet-slash text-red-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Fugas y Ordeñe</h3>
+                    <p class="text-slate-400 text-sm">Detectamos variaciones anómalas en el nivel de tanque mediante sensores de alta precisión y alertas IA.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="glass p-8 rounded-2xl hover:border-red-500/30 transition-all group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-14 h-14 bg-red-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-eye-slash text-red-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Falta de Control Real</h3>
+                    <p class="text-slate-400 text-sm">Tener un GPS no es tener control. Los datos sin análisis son solo ruido. Nosotros los convertimos en acción.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- La Solución (Agente IA) -->
+    <section id="solucion" class="py-24 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-4xl font-bold text-white mb-6">Tu Flota tiene un <span class="text-ocean-400">Copiloto IA</span> que nunca duerme.</h2>
+                    <p class="text-slate-400 mb-8">
+                        Conectamos nuestros Agentes de IA a tu GPS actual mediante servidores MCP (Model Context Protocol). El sistema no solo monitorea, actúa.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start space-x-3">
+                            <div class="mt-1 w-5 h-5 bg-ocean-500/20 rounded-full flex items-center justify-center">
+                                <i class="fas fa-check text-ocean-400 text-[10px]"></i>
+                            </div>
+                            <span class="text-slate-300"><strong>Alertas vía WhatsApp:</strong> El Agente IA contacta al chofer en tiempo real si detecta ralentí excesivo.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <div class="mt-1 w-5 h-5 bg-ocean-500/20 rounded-full flex items-center justify-center">
+                                <i class="fas fa-check text-ocean-400 text-[10px]"></i>
+                            </div>
+                            <span class="text-slate-300"><strong>Reporte de Obediencia:</strong> Sabrás quién corrigió su conducta y quién ignoró la recomendación del sistema.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <div class="mt-1 w-5 h-5 bg-ocean-500/20 rounded-full flex items-center justify-center">
+                                <i class="fas fa-check text-ocean-400 text-[10px]"></i>
+                            </div>
+                            <span class="text-slate-300"><strong>Cero App:</strong> Todo funciona por WhatsApp y telemetría de fondo. Simplicidad absoluta.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="glass p-1 rounded-3xl" data-aos="fade-left">
+                    <div class="bg-ocean-950 rounded-[22px] p-6">
+                        <div class="flex items-center justify-between mb-8 border-b border-white/5 pb-4">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 bg-green-500/20 rounded-full flex items-center justify-center">
+                                    <i class="fab fa-whatsapp text-green-500"></i>
+                                </div>
+                                <div>
+                                    <div class="text-sm font-bold text-white">Agente IA Cavanch-IA</div>
+                                    <div class="text-[10px] text-green-500">En línea</div>
+                                </div>
+                            </div>
+                            <i class="fas fa-ellipsis-v text-slate-500"></i>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="bg-ocean-900 rounded-lg p-3 max-w-[80%] text-sm">
+                                🤖 Hola Juan, detecto que el camión RX-45 lleva 15 min en ralentí en la ZOFRI. Por favor, apaga el motor para optimizar consumo.
+                            </div>
+                            <div class="bg-ocean-500/20 rounded-lg p-3 max-w-[80%] ml-auto text-sm text-right">
+                                Entendido, motor apagado. 👍
+                            </div>
+                            <div class="bg-ocean-900 rounded-lg p-3 max-w-[80%] text-sm">
+                                ✅ Acción registrada. Has ahorrado aprox. 0.8 litros de diesel. ¡Buen trabajo!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboards -->
+    <section id="dashboards" class="py-24 bg-ocean-900/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-16" data-aos="fade-up">
+            <h2 class="text-3xl font-bold text-white mb-4">Dashboards Inteligentes</h2>
+            <p class="text-slate-400">Analítica predictiva que va más allá de un simple mapa.</p>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-4 gap-6">
+            <div class="glass p-6 rounded-2xl text-center" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fas fa-car-battery text-yellow-500 text-3xl mb-4"></i>
+                <div class="text-2xl font-bold text-white mb-1">24.2V</div>
+                <div class="text-xs text-slate-500 uppercase tracking-widest">Voltaje de Batería</div>
+            </div>
+            <div class="glass p-6 rounded-2xl text-center" data-aos="zoom-in" data-aos-delay="200">
+                <i class="fas fa-engine text-ocean-400 text-3xl mb-4"></i>
+                <div class="text-2xl font-bold text-green-500 mb-1">Óptimo</div>
+                <div class="text-xs text-slate-500 uppercase tracking-widest">Estado de Motor</div>
+            </div>
+            <div class="glass p-6 rounded-2xl text-center" data-aos="zoom-in" data-aos-delay="300">
+                <i class="fas fa-chart-line text-purple-500 text-3xl mb-4"></i>
+                <div class="text-2xl font-bold text-white mb-1">IA Predict</div>
+                <div class="text-xs text-slate-500 uppercase tracking-widest">Mantención en 12 días</div>
+            </div>
+            <div class="glass p-6 rounded-2xl text-center" data-aos="zoom-in" data-aos-delay="400">
+                <i class="fas fa-tachometer-alt text-ocean-400 text-3xl mb-4"></i>
+                <div class="text-2xl font-bold text-white mb-1">82%</div>
+                <div class="text-xs text-slate-500 uppercase tracking-widest">Score de Conducción</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADN Iquiqueño -->
+    <section id="adn" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glass p-12 rounded-[40px] overflow-hidden relative">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-ocean-400/10 blur-[100px] -z-10"></div>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div data-aos="fade-right">
+                        <h2 class="text-3xl font-bold text-white mb-6 italic">"ADN Iquiqueño: Ingeniería con visión de Puerto"</h2>
+                        <p class="text-slate-300 leading-relaxed mb-6">
+                            No somos una empresa de software genérica. Somos ingeniería local de Iquique. Combinamos la disciplina y estructura de un músico, la pasión por nuestras playas y la visión estratégica del puerto más importante del norte.
+                        </p>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 rounded-full bg-ocean-500/20 flex items-center justify-center">
+                                <i class="fas fa-anchor text-ocean-400"></i>
+                            </div>
+                            <div class="w-12 h-12 rounded-full bg-ocean-500/20 flex items-center justify-center">
+                                <i class="fas fa-music text-ocean-400"></i>
+                            </div>
+                            <div class="w-12 h-12 rounded-full bg-ocean-500/20 flex items-center justify-center">
+                                <i class="fas fa-umbrella-beach text-ocean-400"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4" data-aos="fade-left">
+                        <img src="https://images.unsplash.com/photo-1590523741491-345ad16960c1?auto=format&fit=crop&q=80&w=400" alt="Iquique Cavancha" class="rounded-2xl grayscale hover:grayscale-0 transition-all duration-500">
+                        <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&q=80&w=400" alt="Music Engineering" class="rounded-2xl mt-8 grayscale hover:grayscale-0 transition-all duration-500">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-24">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-white mb-4">¿Hablamos?</h2>
+                <p class="text-slate-400">Empecemos a ahorrar hoy mismo. Solicita tu demo personalizada.</p>
+            </div>
+            <div class="glass p-8 md:p-12 rounded-3xl" data-aos="fade-up">
+                <form class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs uppercase tracking-widest text-slate-500 mb-2">Nombre</label>
+                            <input type="text" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-ocean-400 transition-all">
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-widest text-slate-500 mb-2">Empresa</label>
+                            <input type="text" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-ocean-400 transition-all">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-widest text-slate-500 mb-2">Email</label>
+                        <input type="email" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-ocean-400 transition-all">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-widest text-slate-500 mb-2">Mensaje</label>
+                        <textarea rows="4" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-ocean-400 transition-all"></textarea>
+                    </div>
+                    <button class="w-full py-4 bg-ocean-500 hover:bg-ocean-400 text-white rounded-xl font-bold text-lg transition-all shadow-xl shadow-ocean-500/30">
+                        Enviar Solicitud
+                    </button>
+                </form>
+            </div>
+            <div class="mt-12 flex justify-center space-x-8 text-2xl text-slate-500">
+                <a href="#" class="hover:text-ocean-400 transition-colors"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="hover:text-green-500 transition-colors"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" class="hover:text-ocean-400 transition-colors"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/5 text-center">
+        <div class="mb-6">
+            <span class="text-xl font-bold text-white tracking-tighter">CAVANCH-<span class="text-ocean-400">IA</span></span>
+        </div>
+        <p class="text-sm text-slate-500">© 2024 Cavanch-IA. Ingeniería & Inteligencia desde Iquique, Chile. 🌊🎸⚙️</p>
+    </footer>
+
+    <script>
+        AOS.init({
+            once: true,
+            offset: 100
+        });
+    </script>
+</body>
+</html>
